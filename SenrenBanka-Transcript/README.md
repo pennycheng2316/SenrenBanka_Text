@@ -21,5 +21,3 @@ Each source line is followed by its matching Chinese localization from the game.
 ## Vocabulary
 
 - [English vocabulary preview](Eng_Vocab/Eng_Vocab_Preview.md)
-
-See [Index.md](Index.md) for the full file list.
